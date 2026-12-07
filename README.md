@@ -35,8 +35,8 @@
 ---
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rizkydaffy&theme=github_dark&animation=sequence&name=Rizky+Daffy+Al+Fajri" height="168" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rizkydaffy&theme=github_dark&animation=sequence" height="168" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rizkydaffy&theme=github_dark&animation=sequence&name=Rizky+Daffy+Al+Fajri" height="120" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rizkydaffy&theme=github_dark&animation=sequence" height="120" />
 </p>
 
 ---
